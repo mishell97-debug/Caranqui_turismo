@@ -1,0 +1,26 @@
+body {
+    font-family: Arial, sans-serif;
+}
+
+.hero {
+    background: linear-gradient(rgba(0,0,0,.55), rgba(0,0,0,.55)), url('../img/hero.jpg') center/cover no-repeat;
+    color: white;
+    min-height: 80vh;
+    display: flex;
+    align-items: center;
+}
+
+.section-title {
+    font-weight: bold;
+    margin-bottom: 1.5rem;
+}
+
+.card img {
+    height: 220px;
+    object-fit: cover;
+}
+
+footer {
+    background: #0d6efd;
+    color: white;
+}
